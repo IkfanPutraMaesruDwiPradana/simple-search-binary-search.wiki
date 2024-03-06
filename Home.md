@@ -35,3 +35,11 @@ A= 63
 B=itu benarr
 
 Inilah yang dikatakan binary search suatu Teknik penebakan yang mengunakan pengambilan nilai Tengah sehingga mampu memperkecil lokasi data
+
+
+-	Binary search in python
+
+
+    
+![image](https://github.com/IkfanPutraMaesruDwiPradana/simple-search-binary-search/assets/162271563/17e22b69-fc7c-4275-a7a3-ca26eeee199c)
+
