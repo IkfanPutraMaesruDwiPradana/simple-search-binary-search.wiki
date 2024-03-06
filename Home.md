@@ -43,3 +43,6 @@ Inilah yang dikatakan binary search suatu Teknik penebakan yang mengunakan penga
     
 ![image](https://github.com/IkfanPutraMaesruDwiPradana/simple-search-binary-search/assets/162271563/17e22b69-fc7c-4275-a7a3-ca26eeee199c)
 
+![image](https://github.com/IkfanPutraMaesruDwiPradana/simple-search-binary-search/assets/162271563/af0ee865-1a74-4c18-894a-58e7381693d8)
+
+
